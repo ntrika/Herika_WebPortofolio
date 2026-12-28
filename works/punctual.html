@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A personal website project by Rika.">
+  <meta name="theme-color" content="#faedf0">
+  <title>Personal Website — Rika</title>
+  <!-- FONTS: ganti keluarga font di sini bila ingin mengubah karakter tipografi. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <!-- STYLESHEETS: file dipisah berdasarkan fungsi agar mudah dicari dan diedit. -->
+  <link rel="stylesheet" href="../assets/css/01-variables.css">
+  <link rel="stylesheet" href="../assets/css/02-base.css">
+  <link rel="stylesheet" href="../assets/css/03-layout.css">
+  <link rel="stylesheet" href="../assets/css/04-navigation.css">
+  <link rel="stylesheet" href="../assets/css/05-components.css">
+  <link rel="stylesheet" href="../assets/css/06-animations.css">
+  <link rel="stylesheet" href="../assets/css/07-responsive.css">
+  <script>try { if (sessionStorage.getItem('fade')) { sessionStorage.removeItem('fade'); document.documentElement.classList.add('fade-in') } } catch (e) { }</script>
+</head>
+
+<body>
+  <!-- HEADER / NAVIGATION: ubah nama situs atau label menu di bagian ini. -->
+  <header class="site-header">
+    <a class="wordmark" href="../index.html" aria-label="Rika, Home">rika<span>.</span></a>
+    <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a href="../pages/about.html">About</a>
+      <a href="../pages/works.html" aria-current="page" class="is-current">Works</a>
+      <a href="../pages/timeline.html">Timeline</a>
+      <a href="../pages/blog.html">Blog</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"
+      aria-controls="main-navigation"><span></span><span></span></button>
+  </header>
+  <!-- PAGE CONTENT: edit the sections inside main to change this page's content. -->
+  <main class="page-wrap article-page" id="main-content">
+    <a class="back-link" href="../pages/works.html">← Back to works</a>
+    <article>
+      <!-- WORK HEADER: replace title, category, year, and overview. -->
+      <h1>Punctual <em><br> Bakti BCA 2026.</em></h1>
+      <!-- WORK DETAILS: describe the context, process, tools, and outcome in these four sections. -->
+      <div class="project-detail">
+        <section>
+          <p class="eyebrow">01 </p>
+          <h2>Overview.</h2>
+          <p>Melalui Bakti Champion Movement, penerima Beasiswa Bakti BCA 2026 ditantang untuk mengidentifikasi 
+            permasalahan UMKM dan merancang solusi yang dapat diterapkan tanpa bantuan modal finansial. Saya berkesempatan memimpin tim Punctual dalam proses eksplorasi ini.</p>
+        </section>
+
+
+        <section>
+          <p class="eyebrow">02</p>
+          <h2>Root Causes</h2>
+
+          <p>
+            Kami memilih Kios Fahdu, usaha yang telah berjalan selama sembilan tahun
+            dan dikelola oleh seorang ibu dengan tiga anak. Dari hasil identifikasi,
+            kami menemukan dua persoalan utama:
+          </p>
+
+          <ul class="text-points">
+            <li>
+              <strong>Keterbatasan digital:</strong>
+              Pemilik belum memiliki akses smartphone dan belum terbiasa menggunakan
+              layanan perbankan digital.
+            </li>
+            <li>
+              <strong>Pengelolaan stok:</strong>
+              Pisang dan kangkung kerap tersisa sehingga menimbulkan kerugian penjualan.
+            </li>
+          </ul>
+        </section>
+
+
+        <section>
+          <p class="eyebrow">03</p>
+          <h2>Execution</h2>
+
+          <p>Kami mengembangkan tiga solusi berdasarkan kebutuhan dan kemampuan pemilik usaha:</p>
+
+          <ul class="text-points">
+            <li>
+              <strong>Pendampingan digital:</strong>
+              Menyusun panduan penggunaan MyBCA, membantu aktivasi QRIS,
+              pengecekan mutasi rekening, dan transaksi kebutuhan usaha melalui smartphone.
+            </li>
+            <li>
+              <strong>Pencatatan stok manual:</strong>
+              Membuat buku sederhana untuk mencatat stok, jumlah penjualan,
+              dan kebutuhan pembelian berikutnya.
+            </li>
+
+            <li>
+              <strong>Pemanfaatan sisa stok:</strong>
+              Mengembangkan alat pencacah pisang dan kangkung, kemudian menjalin
+              kerja sama dengan peternakan babi. Hasilnya memberikan tambahan
+              pendapatan sekitar Rp50.000–Rp70.000 per minggu, bergantung pada
+              jumlah cacahan.
+            </li>
+          </ul>
+        </section>
+
+
+
+        <section>
+          <p class="eyebrow">04</p>
+          <h2>Learnings</h2>
+
+          <p>
+            Menjadi ketua Punctual mengajarkan saya bahwa mewujudkan ide
+            membutuhkan lebih dari sekadar perencanaan.
+          </p>
+
+          <ul class="text-points">
+            <li>
+              <strong>Perspective Taking:</strong>
+              Memahami sudut pandang dan kebutuhan orang lain, baik pemilik UMKM
+              maupun anggota tim.
+            </li>
+            <li>
+              <strong>Team Awareness:</strong>
+              Mengenali potensi, karakter, dan kontribusi setiap anggota.
+            </li>
+            <li>
+              <strong>Trust & Collaboration:</strong>
+              Membangun kepercayaan, membagi tanggung jawab, dan menjaga komunikasi.
+            </li>
+            <li>
+              <strong>Problem Solving:</strong>
+              Mempertimbangkan keterbatasan sumber daya, mencari alternatif,
+              hingga merealisasikan solusi bersama volunteer.
+            </li>
+          </ul>
+        </section>
+
+
+
+
+      </div>
+    </article>
+  </main>
+  <!-- FOOTER: edit the closing note here. -->
+  <footer class="site-footer page-wrap">
+    <a class="wordmark wordmark-small" href="../index.html">rika<span>.</span></a>
+    <span>© <span data-year></span> Rika</span>
+  </footer>
+  <script src="../assets/js/main.js" defer></script>
+</body>
+
+</html>

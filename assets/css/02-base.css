@@ -1,0 +1,84 @@
+/* 02 / BASE — reset, tipografi, dan elemen HTML dasar. */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+
+body {
+    margin: 0;
+    background: var(--page);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+}
+
+body,
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a {
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button {
+    font: inherit;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin-top: 0;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font);
+    font-weight: 500;
+    line-height: 1.13;
+    letter-spacing: -.035em;
+}
+
+h1 {
+    font-size: clamp(3rem, 7.4vw, 6.5rem);
+    letter-spacing: .02em;
+}
+
+h2 {
+    font-size: clamp(1.8rem, 3.4vw, 2.65rem);
+    letter-spacing: .02em;
+}
+
+h3 {
+    font-size: 1.45rem;
+    letter-spacing: .02em;
+}
+
+em {
+    color: var(--rose);
+    font-style: normal;
+}
+
+::selection {
+    background: #e8b7c5;
+    color: var(--ink);
+}
+
+:focus-visible {
+    outline: 2px solid var(--rose);
+    outline-offset: 4px;
+}

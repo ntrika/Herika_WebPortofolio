@@ -1,0 +1,17 @@
+/* 01 / VARIABLES — warna, font, ukuran utama. Ubah nilai di sini untuk mengubah tema seluruh situs. */
+:root {
+  --page: #faedf0;
+  --paper: rgba(255, 253, 245, .78);
+  --rose-panel: rgba(231, 174, 188, .34);
+  --rose-soft: rgba(255, 255, 255, .30);
+  --ink: #38262d;
+  --muted: #817178;
+  --rose: #a84462;
+  --line: rgba(93, 55, 68, .16);
+  --font: "Playfair Display", Georgia, serif;
+  --sans: "DM Sans", Arial, sans-serif;
+  --site-width: 1120px;
+  --header-height: 76px;
+  --radius: 5px;
+  --ease: cubic-bezier(.22, .61, .36, 1);
+}

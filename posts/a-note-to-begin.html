@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A personal note by Rika.">
+  <meta name="theme-color" content="#faedf0">
+  <title>A note to begin — Rika</title>
+  <!-- FONTS: ganti keluarga font di sini bila ingin mengubah karakter tipografi. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <!-- STYLESHEETS: file dipisah berdasarkan fungsi agar mudah dicari dan diedit. -->
+  <link rel="stylesheet" href="../assets/css/01-variables.css">
+  <link rel="stylesheet" href="../assets/css/02-base.css">
+  <link rel="stylesheet" href="../assets/css/03-layout.css">
+  <link rel="stylesheet" href="../assets/css/04-navigation.css">
+  <link rel="stylesheet" href="../assets/css/05-components.css">
+  <link rel="stylesheet" href="../assets/css/06-animations.css">
+  <link rel="stylesheet" href="../assets/css/07-responsive.css">
+  <script>try { if (sessionStorage.getItem('fade')) { sessionStorage.removeItem('fade'); document.documentElement.classList.add('fade-in') } } catch (e) { }</script>
+</head>
+
+<body>
+  <!-- HEADER / NAVIGATION: ubah nama situs atau label menu di bagian ini. -->
+  <header class="site-header">
+    <a class="wordmark" href="../index.html" aria-label="Rika, Home">rika<span>.</span></a>
+    <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a href="../pages/about.html">About</a>
+      <a href="../pages/works.html">Works</a>
+      <a href="../pages/timeline.html">Timeline</a>
+      <a href="../pages/blog.html" aria-current="page" class="is-current">Blog</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"
+      aria-controls="main-navigation"><span></span><span></span></button>
+  </header>
+  <!-- PAGE CONTENT: edit the sections inside main to change this page's content. -->
+  <main class="page-wrap article-page" id="main-content">
+    <a class="back-link" href="../pages/blog.html">← Back to blog</a>
+    <article>
+      <!-- POST HEADER: edit category, date, title, and short summary. -->
+      <header class="article-header">
+        <p class="eyebrow">Personal note · 24 December 2026</p>
+        <h1>Awal <em>Herika.</em></h1>
+        <p class="article-meta"><span data-reading-time="self">Calculating reading time…</span></p>
+      </header>
+      <!-- POST BODY: put the full article inside this element. Reading time is calculated from its text. -->
+      <div class="prose article-body" data-article-body>
+        <p>This is a starter article. Replace this paragraph with your own writing whenever you're ready.</p>
+        <p>A blog does not need to begin with something extraordinary. It can simply be a place to put a thought, leave
+          a record, and return to it later.</p>
+      </div>
+    </article>
+  </main>
+  <!-- FOOTER: edit the closing note here. -->
+  <footer class="site-footer page-wrap">
+    <a class="wordmark wordmark-small" href="../index.html">rika<span>.</span></a>
+    <p>Made slowly, kept intentionally.</p>
+    <span>© <span data-year></span> Rika</span>
+  </footer>
+  <script src="../assets/js/main.js" defer></script>
+</body>
+
+</html>

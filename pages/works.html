@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected projects, experiences, and experiments.">
+  <meta name="theme-color" content="#faedf0">
+  <title>Works — Rika</title>
+  <!-- FONTS: ganti keluarga font di sini bila ingin mengubah karakter tipografi. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <!-- STYLESHEETS: file dipisah berdasarkan fungsi agar mudah dicari dan diedit. -->
+  <link rel="stylesheet" href="../assets/css/01-variables.css">
+  <link rel="stylesheet" href="../assets/css/02-base.css">
+  <link rel="stylesheet" href="../assets/css/03-layout.css">
+  <link rel="stylesheet" href="../assets/css/04-navigation.css">
+  <link rel="stylesheet" href="../assets/css/05-components.css">
+  <link rel="stylesheet" href="../assets/css/06-animations.css">
+  <link rel="stylesheet" href="../assets/css/07-responsive.css">
+  <script>try { if (sessionStorage.getItem('fade')) { sessionStorage.removeItem('fade'); document.documentElement.classList.add('fade-in') } } catch (e) { }</script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+
+<body>
+  <!-- HEADER / NAVIGATION: ubah nama situs atau label menu di bagian ini. -->
+  <header class="site-header">
+    <a class="wordmark" href="../index.html" aria-label="Rika, Home">rika<span>.</span></a>
+    <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a href="../pages/about.html">About</a>
+      <a href="../pages/works.html" aria-current="page" class="is-current">Works</a>
+      <a href="../pages/timeline.html">Timeline</a>
+      <a href="../pages/blog.html">Blog</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"
+      aria-controls="main-navigation"><span></span><span></span></button>
+  </header>
+  <!-- PAGE CONTENT: edit the sections inside main to change this page's content. -->
+  <main class="page-wrap inner-page" id="main-content">
+    <!-- WORKS INTRO: this page collects projects, activities, and selected things you have worked on. -->
+    <h1 class="page-title">Things I've <em>worked on.</em></h1>
+    <!-- WORK CARDS: duplikat satu baris <a> to add a new item. Link each card to its own file in /works/. -->
+    <div class="work-list">
+
+      <a data-aos="flip-up" data-aos-duration="1000" class="work-item" href="../works/National_Summit.html">
+        <h2>National Summit 2026</h2>
+        <p class="detail_work">╰➤ Beasiswa, Brand Ambassador, and personal growth.</p>
+      </a>
+      <a data-aos="flip-up" data-aos-duration="1500" class="work-item" href="../works/punctual.html">
+        <h2>Punctual Bakti BCA</h2>
+        <p class="detail_work">╰➤ Business Case Competition.</p>
+      </a>
+
+      <a data-aos="flip-up" data-aos-duration="2000"  class="work-item" href="../works/FUSION.html">
+        <h2>Fermented Ubi and Fish Innovation for Nutrition (FUSION) </h2>
+        <p class="detail_work">╰➤ Scientific Poster Competition.</p>
+      </a>
+
+      <a data-aos="flip-up" data-aos-duration="2500" class="work-item" href="../works/indonesianext.html">
+        <h2>Road to 9th IndonesiaNEXT </h2>
+        <p class="detail_work">╰➤ Digital skills, new perspectives, and continuous learning.</p>
+      </a>
+
+      <a data-aos="flip-up" data-aos-duration="1000" class="work-item" href="../works/MIPI.html">
+        <h2>MIPI-ILPC </h2>
+        <p class="detail_work">╰➤ Competition.</p>
+      </a>
+
+      <a data-aos="flip-up" data-aos-duration="3500" class="work-item" href="../works/MIPA_COM.html">
+        <h2>MIPA dan Komputer </h2>
+        <p class="detail_work">╰➤ Competition.</p>
+      </a>
+
+      <a data-aos="flip-up" data-aos-duration="4000" class="work-item" href="../works/OSIS.html">
+        <h2>OSIS</h2>
+        <p class="detail_work">╰➤ Organization Internal</p>
+      </a>
+
+      <a data-aos="flip-up" data-aos-duration="4500" class="work-item" href="../works/FPN_LPP_RRI.html">
+        <h2>Festival Pelajar Nusantara</h2>
+        <p class="detail_work">╰➤ Organization External</p>
+      </a>
+
+      <a data-aos="flip-up" data-aos-duration="5000"  class="work-item" href="../works/LKP.html">
+        <h2>Computer Operator Assistant LKP Prestasi </h2>
+        <p class="detail_work">╰➤ Training</p>
+      </a>
+
+      <a data-aos="flip-up" data-aos-duration="5500"  class="work-item" href="../works/Safety & Fire Fighting Training.html">
+        <h2>Safety and Fire Fighting </h2>
+        <p class="detail_work">╰➤ Training</p>
+      </a>
+
+
+    </div>
+  </main>
+  <!-- FOOTER: edit the closing note here. -->
+  <footer class="site-footer page-wrap">
+    <a class="wordmark wordmark-small" href="../index.html">rika<span>.</span></a>
+    <span>© <span data-year></span> Rika</span>
+  </footer>
+  <script src="../assets/js/main.js" defer></script>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+</body>
+
+</html>

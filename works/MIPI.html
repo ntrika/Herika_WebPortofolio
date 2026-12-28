@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A personal website project by Rika.">
+  <meta name="theme-color" content="#faedf0">
+  <title>Personal Website — Rika</title>
+  <!-- FONTS: ganti keluarga font di sini bila ingin mengubah karakter tipografi. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <!-- STYLESHEETS: file dipisah berdasarkan fungsi agar mudah dicari dan diedit. -->
+  <link rel="stylesheet" href="../assets/css/01-variables.css">
+  <link rel="stylesheet" href="../assets/css/02-base.css">
+  <link rel="stylesheet" href="../assets/css/03-layout.css">
+  <link rel="stylesheet" href="../assets/css/04-navigation.css">
+  <link rel="stylesheet" href="../assets/css/05-components.css">
+  <link rel="stylesheet" href="../assets/css/06-animations.css">
+  <link rel="stylesheet" href="../assets/css/07-responsive.css">
+  <script>try { if (sessionStorage.getItem('fade')) { sessionStorage.removeItem('fade'); document.documentElement.classList.add('fade-in') } } catch (e) { }</script>
+</head>
+
+<body>
+  <!-- HEADER / NAVIGATION: ubah nama situs atau label menu di bagian ini. -->
+  <header class="site-header">
+    <a class="wordmark" href="../index.html" aria-label="Rika, Home">rika<span>.</span></a>
+    <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a href="../pages/about.html">About</a>
+      <a href="../pages/works.html" aria-current="page" class="is-current">Works</a>
+      <a href="../pages/timeline.html">Timeline</a>
+      <a href="../pages/blog.html">Blog</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"
+      aria-controls="main-navigation"><span></span><span></span></button>
+  </header>
+  <!-- PAGE CONTENT: edit the sections inside main to change this page's content. -->
+  <main class="page-wrap article-page" id="main-content">
+    <a class="back-link" href="../pages/works.html">← Back to works</a>
+    <article>
+      <!-- WORK HEADER: replace title, category, year, and overview. -->
+      <h1>MIPI Informatics Logical <em><br>Programming.</em></h1>
+      <!-- WORK DETAILS: describe the context, process, tools, and outcome in these four sections. -->
+      <div class="project-detail">
+        <section>
+          <p class="eyebrow">01 </p>
+          <h2>Overview.</h2>
+          <p>Saya mengikuti Informatics Logical Programming Competition (ILPC) 2023 yang 
+            diselenggarakan oleh Diskominfo Papua bersama MIPI Papua. Kompetisi ini memperkenalkan saya pada dunia informatika,
+            khususnya hubungan antara logika matematika, algoritma, dan pemrograman.</p>
+        </section>
+
+
+        <section>
+          <p class="eyebrow">02</p>
+          <h2>Involvement</h2>
+          <p>Saya mempelajari dan menjawab soal-soal seputar logika matematika dan pemrograman. Dalam tahap finalisasi, saya belajar untuk
+            menyelesaikan program dengan bahasa C++.</p>
+        </section>
+
+
+        <section>
+          <p class="eyebrow">03</p>
+          <h2>Outcomes</h2>
+
+          <p>Kompetisi ini membuka ketertarikan saya pada bidang teknologi informasi. 
+            Saya mulai memahami bahwa pemrograman bukan hanya tentang menulis kode, tetapi juga tentang bagaimana logika para pencipta dibaliknya, untuk
+            menemukan solusi, memecahkan masalah dan berhasil menjalankan program.</p>
+        </section>
+
+  
+
+
+      </div>
+    </article>
+  </main>
+  <!-- FOOTER: edit the closing note here. -->
+  <footer class="site-footer page-wrap">
+    <a class="wordmark wordmark-small" href="../index.html">rika<span>.</span></a>
+    <span>© <span data-year></span> Rika</span>
+  </footer>
+  <script src="../assets/js/main.js" defer></script>
+</body>
+
+</html>

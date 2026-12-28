@@ -1,0 +1,487 @@
+
+
+/* 07 / RESPONSIVE — aturan tablet dan ponsel. Edit breakpoint di sini. */
+@media (max-width: 820px) {
+
+  .page-wrap,
+  .site-header {
+    width: min(var(--site-width), calc(100% - 42px));
+  }
+
+  .main-nav {
+    gap: 16px;
+  }
+
+  .main-nav a {
+    font-size: .84rem;
+  }
+
+  .home-intro {
+    padding-top: 88px;
+  }
+}
+
+@media (max-width: 680px) {
+  :root {
+    --header-height: 66px;
+  }
+
+  .site-header {
+    min-height: var(--header-height);
+    gap: 14px;
+  }
+
+  .wordmark {
+    font-size: 1.85rem;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .main-nav {
+    position: absolute;
+    top: calc(100% + 1px);
+    right: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 8px 18px 14px;
+    border: 1px solid var(--line);
+    border-top: 0;
+    border-radius: 0 0 var(--radius) var(--radius);
+    background: rgba(250, 237, 240, .97);
+    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-7px);
+    transition: opacity .22s ease, transform .22s ease, visibility .22s;
+  }
+
+  .main-nav.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .main-nav a {
+    padding: 11px 0;
+    font-size: .95rem;
+  }
+
+  .main-nav a::after {
+    display: none;
+  }
+
+  .page-wrap {
+    width: calc(100% - 38px);
+  }
+
+  .home-intro {
+    padding-top: 76px;
+    padding-bottom: 62px;
+  }
+
+  .home-intro .eyebrow {
+    margin-bottom: 22px;
+  }
+
+  .home-intro h1 {
+    font-size: clamp(3rem, 13vw, 5rem);
+    line-height: 1.06;
+  }
+
+  .intro-copy {
+    max-width: 470px;
+  }
+
+  .home-grid,
+  .project-grid,
+  .about-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .home-grid .feature-card:last-child {
+    grid-column: auto;
+  }
+
+  .feature-card {
+    min-height: 255px;
+    padding: 26px;
+  }
+
+  .feature-card h2 {
+    margin-top: 17px;
+  }
+
+  .section-block {
+    padding-top: 70px;
+    padding-bottom: 65px;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 13px;
+  }
+
+  .inner-page {
+    padding-top: 65px;
+    padding-bottom: 75px;
+  }
+
+  .page-lead {
+    margin-bottom: 36px;
+  }
+
+  .about-photo,
+  .about-photo img {
+    min-height: 270px;
+  }
+
+  .entry-row {
+    grid-template-columns: 1fr;
+    gap: 3px;
+    padding: 15px 0;
+  }
+
+  .entry-type {
+    margin-top: 2px;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .site-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 7px;
+    padding-top: 20px;
+  }
+
+  .contact-links a {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .article-page {
+    width: calc(100% - 38px);
+    padding-top: 35px;
+  }
+}
+
+@media (max-width: 380px) {
+
+  .page-wrap,
+  .site-header,
+  .article-page {
+    width: calc(100% - 30px);
+  }
+
+  .home-intro h1 {
+    font-size: 2.85rem;
+  }
+
+  .feature-card {
+    padding: 22px;
+  }
+}
+
+/* RAPIH — jarak atas dekat, ukuran pas satu layar. */
+html {
+  overflow-x: hidden;
+}
+
+.page-wrap .page-wrap,
+.page-wrap.page-wrap>section {
+  width: 100%;
+}
+
+.inner-page {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100svh - var(--header-height));
+  padding-top: clamp(28px, 5vh, 52px);
+  padding-bottom: 40px;
+}
+
+.inner-page>* {
+  flex-shrink: 0;
+}
+
+.home-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: calc(100svh - var(--header-height) - clamp(28px, 5vh, 52px));
+  padding: 0 0 40px;
+}
+
+h1,
+.page-title,
+.home-intro h1,
+.article-header h1 {
+  font-size: clamp(2.4rem, min(5.4vw, 9vh), 4.5rem);
+  line-height: 1.12;
+}
+
+.home-intro h1 {
+  font-size: clamp(2.6rem, min(6.4vw, 11vh), 5.4rem);
+}
+
+h2,
+.feature-card h2,
+.project-card h2 {
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+}
+
+.eyebrow {
+  font-size: .88rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.page-lead {
+  margin-bottom: clamp(24px, 4vh, 38px);
+}
+
+.article-page {
+  padding-top: 28px;
+}
+
+.article-header {
+  padding-top: 8px;
+}
+
+.project-grid {
+  flex: 1 0 auto;
+  max-height: 340px;
+}
+
+.feature-card {
+  min-height: 250px;
+}
+
+.about-photo,
+.about-photo img {
+  min-height: min(390px, 52vh);
+}
+
+/* HOME — di tengah, diapit bunga. */
+.home-intro {
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: calc(100svh - var(--header-height) - clamp(28px, 5vh, 52px));
+  padding: 0 0 clamp(28px, 5vh, 52px);
+  box-sizing: content-box;
+  min-height: calc(100svh - var(--header-height) - 2 * clamp(28px, 5vh, 52px));
+}
+
+.home-intro h1 {
+  font-size: clamp(2.4rem, min(5vw, 10vh), 4.6rem);
+}
+
+.home-intro> :not(.flower) {
+  position: relative;
+  z-index: 1;
+}
+
+.flower {
+  position: absolute;
+  bottom: 0;
+  width: clamp(90px, 14vw, 180px);
+  height: auto;
+  max-height: 70%;
+  object-fit: contain;
+  object-position: bottom;
+}
+
+.flower-left {
+  left: 0;
+}
+
+.flower-right {
+  right: 0;
+}
+
+.about-button {
+  padding: 11px 24px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--rose);
+  color: #fffaf8;
+}
+
+@media (max-width: 900px) {
+  .flower {
+    width: 72px;
+    opacity: .8;
+  }
+
+  .home-intro {
+    padding-inline: 46px;
+  }
+}
+
+/* ABOUT — ringkas. */
+.about-layout {
+  min-height: calc(100svh - 300px);
+  gap: clamp(28px, 5vw, 64px);
+}
+
+.about-layout .prose h2 {
+  margin: 0 0 8px;
+  font-size: 1.55rem;
+}
+
+.about-layout .prose ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+/* WORKS — daftar ke bawah. */
+.work-list {
+  display: grid;
+  gap: 12px;
+  width: 100%;
+  max-width: 680px;
+  margin: 8px auto 0 0;
+}
+
+.work-item {
+  display: block;
+  padding: 18px 26px;
+  background: var(--paper);
+  border: 1px solid rgba(93, 55, 68, .10);
+  border-radius: var(--radius);
+  text-decoration: none;
+  transition: background .25s ease, border-color .25s ease;
+}
+
+.work-item:hover {
+  background: #fffdfb;
+  border-color: var(--rose);
+}
+
+.work-item span {
+  color: var(--rose);
+  font-size: .8rem;
+  font-weight: 600;
+}
+
+.work-item h2 {
+  margin: 2px 0 0;
+  font-size: 1.55rem;
+}
+
+/* WORKS — selebar daftar Timeline. */
+/* WORKS — selebar daftar Blog. */
+.work-list {
+  width: 100%;
+  max-width: none;
+  margin: 8px 0 0;
+}
+
+
+/* BLOG — merapatkan jarak caption dan arsip */
+.page-lead {
+  margin-bottom: 20px;
+}
+
+.archive-year {
+  margin-top: 20px;
+}
+
+/* HP — Home dan Works. */
+@media (max-width: 680px) {
+  .home-intro {
+    display: grid;
+    position: relative;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    align-content: center;
+    column-gap: 12px;
+    padding: 0 0 24px;
+    box-sizing: border-box;
+    min-height: calc(100svh - var(--header-height) - 28px);
+  }
+
+  .home-intro> :not(.flower) {
+    grid-column: 1 / -1;
+    transform: translateY(-35px);
+  }
+
+  .home-intro h1 {
+    font-size: clamp(2rem, 10vw, 3rem);
+    line-height: 1.15;
+    margin-bottom: 18px;
+  }
+
+  .home-intro h1 br {
+    display: none;
+  }
+
+  .home-intro h1 em {
+    display: block;
+  }
+
+  .home-intro .intro-copy {
+    max-width: 300px;
+  }
+
+  /* BUNGA */
+  .flower {
+    position: absolute;
+    bottom: 1px;
+    width: 100px;
+    height: auto;
+    margin: 0;
+    transform: none;
+    opacity: 1;
+  }
+
+  .flower-left {
+    left: calc(50% - 105px);
+  }
+
+  .flower-right {
+    right: calc(50% - 105px);
+  }
+
+  .inner-page {
+    padding-top: 28px;
+  }
+
+  .page-title {
+    font-size: clamp(2.2rem, 11vw, 3rem);
+    margin-bottom: 18px;
+  }
+
+  .work-list {
+    max-width: none;
+    margin: 0;
+  }
+
+  .work-item {
+    padding: 16px 18px;
+  }
+
+  .work-item h2 {
+    font-size: 1.3rem;
+    overflow-wrap: anywhere;
+  }
+}
+
+.page-title,
+.intro-copy {
+  text-wrap: balance;
+}

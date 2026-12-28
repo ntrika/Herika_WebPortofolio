@@ -1,0 +1,42 @@
+/* 06 / ANIMATIONS — pudar krem antar halaman; tulisan tidak bergerak. */
+html::after {
+    content: "";
+    position: fixed;
+    inset: var(--header-height) 0 0;
+    z-index: 90;
+    pointer-events: none;
+    background: #fbf5ee;
+    opacity: 0;
+    visibility: hidden;
+}
+
+html.fade-out::after {
+    visibility: visible;
+    animation: veil .22s ease both;
+}
+
+html.fade-in::after {
+    visibility: visible;
+    animation: veil .4s ease reverse both;
+}
+
+@keyframes veil {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html::after {
+        display: none;
+    }
+
+    * {
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
