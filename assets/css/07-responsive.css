@@ -485,3 +485,129 @@ h2,
 .intro-copy {
   text-wrap: balance;
 }
+
+/* =========================================================
+   WORKS FILTER & 2-COLUMN GRID (Desktop 2 kolom, HP 1 kolom)
+   ========================================================= */
+.work-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0 22px;
+}
+
+.filter-btn {
+  padding: 7px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: .82rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+
+.filter-btn:hover {
+  border-color: var(--rose);
+  color: var(--rose);
+}
+
+.filter-btn.is-active {
+  background: var(--rose);
+  border-color: var(--rose);
+  color: #fffaf8;
+}
+
+/* Grid 2 kolom di desktop */
+.work-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+/* Kartu & animasi halus saat filter berubah */
+.work-item {
+  display: flex;
+  flex-direction: column;
+  padding: 22px 24px;
+  background: var(--paper);
+  border: 1px solid rgba(93, 55, 68, .12);
+  border-radius: var(--radius);
+  text-decoration: none;
+  animation: workFadeIn .28s var(--ease);
+  transition: transform .25s var(--ease), background .25s ease, border-color .25s ease;
+}
+
+.work-item:hover {
+  transform: translateY(-3px);
+  background: #fffdfb;
+  border-color: var(--rose);
+}
+
+.work-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.work-tag {
+  color: var(--rose);
+  font-family: var(--sans);
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.work-year {
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: .75rem;
+}
+
+.work-item h2 {
+  margin: 0 0 6px;
+  font-size: 1.45rem;
+  line-height: 1.25;
+}
+
+.work-item .detail_work {
+  margin: 0;
+}
+
+.works-empty {
+  grid-column: 1 / -1;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: .92rem;
+  padding: 24px 0;
+}
+
+@keyframes workFadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsif HP: otomatis jadi 1 kolom */
+@media (max-width: 680px) {
+  .work-list {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .work-filters {
+    gap: 6px;
+    margin-bottom: 16px;
+  }
+
+  .filter-btn {
+    padding: 6px 13px;
+    font-size: .78rem;
+  }
+}

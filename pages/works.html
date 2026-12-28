@@ -41,62 +41,21 @@
   </header>
   <!-- PAGE CONTENT: edit the sections inside main to change this page's content. -->
   <main class="page-wrap inner-page" id="main-content">
-    <!-- WORKS INTRO: this page collects projects, activities, and selected things you have worked on. -->
+    <!-- WORKS INTRO -->
     <h1 class="page-title">Things I've <em>worked on.</em></h1>
-    <!-- WORK CARDS: duplikat satu baris <a> to add a new item. Link each card to its own file in /works/. -->
-    <div class="work-list">
 
-      <a data-aos="flip-up" data-aos-duration="1000" class="work-item" href="../works/National_Summit.html">
-        <h2>National Summit 2026</h2>
-        <p class="detail_work">╰➤ Beasiswa, Brand Ambassador, and personal growth.</p>
-      </a>
-      <a data-aos="flip-up" data-aos-duration="1500" class="work-item" href="../works/punctual.html">
-        <h2>Punctual Bakti BCA</h2>
-        <p class="detail_work">╰➤ Business Case Competition.</p>
-      </a>
-
-      <a data-aos="flip-up" data-aos-duration="2000"  class="work-item" href="../works/FUSION.html">
-        <h2>Fermented Ubi and Fish Innovation for Nutrition (FUSION) </h2>
-        <p class="detail_work">╰➤ Scientific Poster Competition.</p>
-      </a>
-
-      <a data-aos="flip-up" data-aos-duration="2500" class="work-item" href="../works/indonesianext.html">
-        <h2>Road to 9th IndonesiaNEXT </h2>
-        <p class="detail_work">╰➤ Digital skills, new perspectives, and continuous learning.</p>
-      </a>
-
-      <a data-aos="flip-up" data-aos-duration="1000" class="work-item" href="../works/MIPI.html">
-        <h2>MIPI-ILPC </h2>
-        <p class="detail_work">╰➤ Competition.</p>
-      </a>
-
-      <a data-aos="flip-up" data-aos-duration="3500" class="work-item" href="../works/MIPA_COM.html">
-        <h2>MIPA dan Komputer </h2>
-        <p class="detail_work">╰➤ Competition.</p>
-      </a>
-
-      <a data-aos="flip-up" data-aos-duration="4000" class="work-item" href="../works/OSIS.html">
-        <h2>OSIS</h2>
-        <p class="detail_work">╰➤ Organization Internal</p>
-      </a>
-
-      <a data-aos="flip-up" data-aos-duration="4500" class="work-item" href="../works/FPN_LPP_RRI.html">
-        <h2>Festival Pelajar Nusantara</h2>
-        <p class="detail_work">╰➤ Organization External</p>
-      </a>
-
-      <a data-aos="flip-up" data-aos-duration="5000"  class="work-item" href="../works/LKP.html">
-        <h2>Computer Operator Assistant LKP Prestasi </h2>
-        <p class="detail_work">╰➤ Training</p>
-      </a>
-
-      <a data-aos="flip-up" data-aos-duration="5500"  class="work-item" href="../works/Safety & Fire Fighting Training.html">
-        <h2>Safety and Fire Fighting </h2>
-        <p class="detail_work">╰➤ Training</p>
-      </a>
-
-
+    <!-- FILTER BUTTONS: tambah tombol baru di sini kalau ada kategori baru -->
+    <div class="work-filters" role="tablist" aria-label="Filter works">
+      <button class="filter-btn is-active" type="button" data-filter="all">All</button>
+      <button class="filter-btn" type="button" data-filter="activities">Activities</button>
+      <button class="filter-btn" type="button" data-filter="competitions">Competitions</button>
+      <button class="filter-btn" type="button" data-filter="organizations">Organizations</button>
+      <button class="filter-btn" type="button" data-filter="training">Training</button>
+      <button class="filter-btn" type="button" data-filter="projects">Projects</button>
     </div>
+
+    <!-- WORK CARDS: otomatis diisi oleh assets/js/works-data.js -->
+    <div class="work-list" id="work-list"></div>
   </main>
   <!-- FOOTER: edit the closing note here. -->
   <footer class="site-footer page-wrap">
@@ -104,6 +63,7 @@
     <span>© <span data-year></span> Rika</span>
   </footer>
   <script src="../assets/js/main.js" defer></script>
+  <script src="../assets/js/works-data.js" defer></script>
 
   <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
   <script>
